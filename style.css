@@ -925,6 +925,27 @@ body::before {
   line-height: 1.4;
 }
 
+.contact-card-content a {
+  color: var(--text-secondary);
+  text-decoration: none;
+  transition: var(--transition-fast);
+}
+
+.contact-card-content a:hover {
+  color: var(--accent);
+}
+
+.contact-card-link {
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.contact-card-link .contact-card-icon,
+.contact-card-link .contact-card-content {
+  position: relative;
+  z-index: 1;
+}
+
 .contact-availability {
   display: inline-flex;
   align-items: center;
@@ -1059,4 +1080,32 @@ body::before {
     align-self: stretch;
     justify-content: center;
   }
+}
+
+/* ===== TOAST NOTIFICATION ===== */
+.toast-notification {
+  position: fixed;
+  bottom: 32px;
+  left: 50%;
+  transform: translateX(-50%) translateY(100px);
+  padding: 16px 28px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-hover);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--radius-md);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  font-weight: 500;
+  backdrop-filter: blur(16px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4), 0 0 20px rgba(0, 212, 255, 0.08);
+  z-index: 10000;
+  opacity: 0;
+  transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.3s ease;
+  white-space: nowrap;
+}
+
+.toast-notification.visible {
+  transform: translateX(-50%) translateY(0);
+  opacity: 1;
 }

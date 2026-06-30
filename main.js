@@ -155,6 +155,37 @@ document.querySelectorAll('.chip').forEach((chip) => {
   });
 });
 
+// ===== CONTACT FORM: submit feedback =====
+const contactForm = document.getElementById('contactForm');
+
+if (contactForm) {
+  contactForm.addEventListener('submit', function () {
+    // Show a toast — form will POST to FormSubmit.co naturally
+    showToast('Sending your message... 📧');
+  });
+}
+
+// ===== TOAST NOTIFICATION =====
+function showToast(message) {
+  // Remove existing toast if any
+  const existing = document.querySelector('.toast-notification');
+  if (existing) existing.remove();
+
+  const toast = document.createElement('div');
+  toast.className = 'toast-notification';
+  toast.textContent = message;
+  document.body.appendChild(toast);
+
+  // Trigger animation
+  requestAnimationFrame(() => toast.classList.add('visible'));
+
+  // Auto-dismiss after 4s
+  setTimeout(() => {
+    toast.classList.remove('visible');
+    setTimeout(() => toast.remove(), 400);
+  }, 4000);
+}
+
 console.log(
   '%c🚀 Portfolio loaded successfully',
   'color: #00d4ff; font-size: 14px; font-weight: 600;'

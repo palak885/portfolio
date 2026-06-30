@@ -65,7 +65,7 @@
             <rect x="14" y="14" width="7" height="7" />
             <rect x="3" y="14" width="7" height="7" />
           </svg>
-          View Projects
+          View skills
         </a>
         <a href="#" class="btn btn-secondary" id="downloadResume">
           <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -219,24 +219,26 @@
         <div class="contact-grid reveal">
           <!-- Contact Info Cards -->
           <div class="contact-info">
-            <div class="contact-card">
+            <a href="mailto:palaksrivastava885@gmail.com" class="contact-card contact-card-link">
               <div class="contact-card-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
-                  <polyline points="22,6 12,13 2,6"/>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                  <polyline points="22,6 12,13 2,6" />
                 </svg>
               </div>
               <div class="contact-card-content">
                 <h4>Email</h4>
-                <p>palak@example.com</p>
+                <p>palaksrivastava885@gmail.com ↗</p>
               </div>
-            </div>
+            </a>
 
             <div class="contact-card">
               <div class="contact-card-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
-                  <circle cx="12" cy="10" r="3"/>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
                 </svg>
               </div>
               <div class="contact-card-content">
@@ -245,19 +247,21 @@
               </div>
             </div>
 
-            <div class="contact-card">
+            <a href="https://www.linkedin.com/in/palak-srivastava-b3260233b" target="_blank" rel="noopener"
+              class="contact-card contact-card-link">
               <div class="contact-card-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
-                  <rect x="2" y="9" width="4" height="12"/>
-                  <circle cx="4" cy="4" r="2"/>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                  <rect x="2" y="9" width="4" height="12" />
+                  <circle cx="4" cy="4" r="2" />
                 </svg>
               </div>
               <div class="contact-card-content">
                 <h4>LinkedIn</h4>
-                <p>Connect with me</p>
+                <p>Connect with me ↗</p>
               </div>
-            </div>
+            </a>
 
             <div class="contact-availability">
               <span class="dot"></span>
@@ -265,28 +269,37 @@
             </div>
           </div>
 
-          <!-- Contact Form -->
-          <form class="contact-form" id="contactForm">
+          <!-- Contact Form (powered by FormSubmit.co — sends to your Gmail) -->
+          <form class="contact-form" id="contactForm" action="https://formsubmit.co/palaksrivastava885@gmail.com"
+            method="POST">
+            <!-- FormSubmit config -->
+            <input type="hidden" name="_subject" value="New message from your portfolio!">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_template" value="table">
+            <input type="text" name="_honey" style="display:none">
+
             <div class="form-group">
               <label for="contactName">Name</label>
-              <input type="text" id="contactName" placeholder="Your name" required>
+              <input type="text" id="contactName" name="name" placeholder="Your name" required>
             </div>
             <div class="form-group">
               <label for="contactEmail">Email</label>
-              <input type="email" id="contactEmail" placeholder="you@example.com" required>
+              <input type="email" id="contactEmail" name="email" placeholder="you@example.com" required>
             </div>
             <div class="form-group">
               <label for="contactSubject">Subject</label>
-              <input type="text" id="contactSubject" placeholder="What's this about?">
+              <input type="text" id="contactSubject" name="subject" placeholder="What's this about?">
             </div>
             <div class="form-group">
               <label for="contactMessage">Message</label>
-              <textarea id="contactMessage" placeholder="Tell me about your project..." rows="5" required></textarea>
+              <textarea id="contactMessage" name="message" placeholder="Tell me about your project..." rows="5"
+                required></textarea>
             </div>
             <button type="submit" class="btn btn-primary contact-btn">
-              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <line x1="22" y1="2" x2="11" y2="13"/>
-                <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <line x1="22" y1="2" x2="11" y2="13" />
+                <polygon points="22 2 15 22 11 13 2 9 22 2" />
               </svg>
               Send Message
             </button>
@@ -299,7 +312,7 @@
   <!-- ==================== FOOTER ==================== -->
   <footer class="footer">
     <div class="container">
-      <p>Designed &amp; built by Palak S rivastava &bull; <span class="accent">&copy; 2026</span></p>
+      <p>Designed &amp; built by Palak Srivastava &bull; <span class="accent">&copy; 2026</span></p>
     </div>
   </footer>
 
