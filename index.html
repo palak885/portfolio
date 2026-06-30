@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Palak Srivastava— Full-Stack Developer</title>
+  <meta name="description"
+    content="Full-Stack Developer specializing in React, Node.js, and scalable web applications. Crafting digital experiences that combine elegant design with robust engineering." />
+  <meta name="theme-color" content="#0a0a0a" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <nav class="navbar" id="navbar">
+    <div class="navbar-inner">
+      <a href="#hero" class="nav-logo">Palak<span>.</span>Srivastava</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ==================== HERO ==================== -->
+  <section class="hero section" id="hero">
+    <div class="container hero-content">
+      <div class="hero-badge">
+        <span class="dot"></span>
+        Available for work
+      </div>
+
+      <h1 class="hero-name">Palak Srivastava</h1>
+
+      <p class="hero-title">
+        <span class="accent">Full-Stack</span> Developer
+      </p>
+
+      <p class="hero-tagline">
+        I design &amp; build modern web experiences — from pixel-perfect interfaces to scalable backend systems.
+      </p>
+
+      <div class="hero-cta">
+        <a href="#skills" class="btn btn-primary">
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="7" height="7" />
+            <rect x="14" y="3" width="7" height="7" />
+            <rect x="14" y="14" width="7" height="7" />
+            <rect x="3" y="14" width="7" height="7" />
+          </svg>
+          View Projects
+        </a>
+        <a href="#" class="btn btn-secondary" id="downloadResume">
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="7 10 12 15 17 10" />
+            <line x1="12" y1="15" x2="12" y2="3" />
+          </svg>
+          Download Resume
+        </a>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <div class="scroll-mouse"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ==================== ABOUT ==================== -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">About Me</span>
+        <h2 class="section-title">Turning ideas into reality</h2>
+        <p class="section-subtitle">A quick look at who I am and what drives my work.</p>
+      </div>
+
+      <div class="about-grid reveal">
+        <div class="about-photo-wrapper">
+          <img src="photo.plk.png" alt="Palak Srivastava-Full-Stack Developer" class="about-photo" />
+        </div>
+        <div class="about-text">
+          <h3>Hey, I'm Palak 👋</h3>
+          <p>
+            I'm a <span class="highlight">Full-Stack Developer</span> with a passion for building clean, performant, and
+            user-centric web applications. I specialize in the JavaScript ecosystem — from crafting responsive frontends
+            with React and Next.js to designing robust APIs with Node.js and PostgreSQL.
+          </p>
+          <p>
+            Over the past <span class="highlight">1 years</span>, I've worked with startups and agencies to ship
+            products that scale. I believe great software lives at the intersection of thoughtful design and solid
+            engineering — and I strive to bring both to every project.
+          </p>
+          <p>
+            When I'm not coding, you'll find me exploring open-source projects, writing technical articles, or
+            perfecting my espresso game.
+          </p>
+
+          <div class="about-stats reveal-stagger">
+            <div class="stat">
+              <div class="stat-number">1</div>
+              <div class="stat-label">Years Exp.</div>
+            </div>
+            <div class="stat">
+              <div class="stat-number">10+</div>
+              <div class="stat-label">Projects</div>
+            </div>
+            <div class="stat">
+              <div class="stat-number">15</div>
+              <div class="stat-label">Clients</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SKILLS ==================== -->
+  <section class="section" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Tech Stack</span>
+        <h2 class="section-title">Skills &amp; Technologies</h2>
+        <p class="section-subtitle">The tools and technologies I use to bring products to life.</p>
+      </div>
+
+      <div class="skills-categories reveal-stagger">
+        <!-- Frontend -->
+        <div class="skill-category">
+          <div class="skill-category-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <polyline points="16 18 22 12 16 6" />
+              <polyline points="8 6 2 12 8 18" />
+            </svg>
+          </div>
+          <h3>Frontend</h3>
+          <div class="skill-chips">
+            <span class="chip"><span class="chip-dot"></span>React</span>
+            <span class="chip"><span class="chip-dot"></span>Next.js</span>
+            <span class="chip"><span class="chip-dot"></span>TypeScript</span>
+            <span class="chip"><span class="chip-dot"></span>Tailwind CSS</span>
+            <span class="chip"><span class="chip-dot"></span>HTML / CSS</span>
+            <span class="chip"><span class="chip-dot"></span>Framer Motion</span>
+          </div>
+        </div>
+
+        <!-- Backend -->
+        <div class="skill-category">
+          <div class="skill-category-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="8" rx="2" ry="2" />
+              <rect x="2" y="14" width="20" height="8" rx="2" ry="2" />
+              <line x1="6" y1="6" x2="6.01" y2="6" />
+              <line x1="6" y1="18" x2="6.01" y2="18" />
+            </svg>
+          </div>
+          <h3>Backend</h3>
+          <div class="skill-chips">
+            <span class="chip"><span class="chip-dot"></span>Node.js</span>
+            <span class="chip"><span class="chip-dot"></span>Express</span>
+            <span class="chip"><span class="chip-dot"></span>PostgreSQL</span>
+            <span class="chip"><span class="chip-dot"></span>MongoDB</span>
+            <span class="chip"><span class="chip-dot"></span>GraphQL</span>
+            <span class="chip"><span class="chip-dot"></span>REST APIs</span>
+          </div>
+        </div>
+
+        <!-- Tools & DevOps -->
+        <div class="skill-category">
+          <div class="skill-category-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path
+                d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+            </svg>
+          </div>
+          <h3>Tools & DevOps</h3>
+          <div class="skill-chips">
+            <span class="chip"><span class="chip-dot"></span>Git</span>
+            <span class="chip"><span class="chip-dot"></span>Docker</span>
+            <span class="chip"><span class="chip-dot"></span>Vercel</span>
+            <span class="chip"><span class="chip-dot"></span>AWS</span>
+            <span class="chip"><span class="chip-dot"></span>CI/CD</span>
+            <span class="chip"><span class="chip-dot"></span>Figma</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- ==================== CONTACT ==================== -->
+    <div class="contact-section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Get In Touch</span>
+          <h2 class="section-title">Contact Me</h2>
+          <p class="section-subtitle">Have a project in mind or just want to say hello? I'd love to hear from you.</p>
+        </div>
+
+        <div class="contact-grid reveal">
+          <!-- Contact Info Cards -->
+          <div class="contact-info">
+            <div class="contact-card">
+              <div class="contact-card-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                  <polyline points="22,6 12,13 2,6"/>
+                </svg>
+              </div>
+              <div class="contact-card-content">
+                <h4>Email</h4>
+                <p>palak@example.com</p>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-card-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+              </div>
+              <div class="contact-card-content">
+                <h4>Location</h4>
+                <p>India</p>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-card-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                  <rect x="2" y="9" width="4" height="12"/>
+                  <circle cx="4" cy="4" r="2"/>
+                </svg>
+              </div>
+              <div class="contact-card-content">
+                <h4>LinkedIn</h4>
+                <p>Connect with me</p>
+              </div>
+            </div>
+
+            <div class="contact-availability">
+              <span class="dot"></span>
+              Currently available for freelance work
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="contactName">Name</label>
+              <input type="text" id="contactName" placeholder="Your name" required>
+            </div>
+            <div class="form-group">
+              <label for="contactEmail">Email</label>
+              <input type="email" id="contactEmail" placeholder="you@example.com" required>
+            </div>
+            <div class="form-group">
+              <label for="contactSubject">Subject</label>
+              <input type="text" id="contactSubject" placeholder="What's this about?">
+            </div>
+            <div class="form-group">
+              <label for="contactMessage">Message</label>
+              <textarea id="contactMessage" placeholder="Tell me about your project..." rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary contact-btn">
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="22" y1="2" x2="11" y2="13"/>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+              </svg>
+              Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container">
+      <p>Designed &amp; built by Palak S rivastava &bull; <span class="accent">&copy; 2026</span></p>
+    </div>
+  </footer>
+
+  <!-- ==================== SCRIPTS ==================== -->
+  <script src="main.js"></script>
+</body>
+
+</html>
